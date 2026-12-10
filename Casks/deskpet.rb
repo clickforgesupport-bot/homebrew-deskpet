@@ -1,6 +1,6 @@
 cask "deskpet" do
-  version "0.28.0"
-  sha256 "12e128ac45bed291f89211f8ef9f8a168739463bccc366042e692e30da9ec608"
+  version "0.29.0"
+  sha256 "f5e2c0b801a1b17968716c69b4057dc063f1a956163589978c3d26821135158c"
 
   url "https://deskpet-dev.clickforge.workers.dev/DeskPet-#{version}.zip"
   name "DeskPet"
