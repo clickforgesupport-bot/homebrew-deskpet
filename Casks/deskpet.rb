@@ -1,14 +1,14 @@
 cask "deskpet" do
-  version "0.29.0"
-  sha256 "f5e2c0b801a1b17968716c69b4057dc063f1a956163589978c3d26821135158c"
+  version "0.29.1"
+  sha256 "3be65815e80edd924f6d9f2f4e1b75f929b69745a075dc56e7e9c7e97e82439a"
 
-  url "https://deskpet-dev.clickforge.workers.dev/DeskPet-#{version}.zip"
+  url "https://deskpet.clickforge.dev/DeskPet-#{version}.zip"
   name "DeskPet"
   desc "Cucciolo da accudire che vive sul Dock del Mac"
-  homepage "https://deskpet-dev.clickforge.workers.dev/download"
+  homepage "https://deskpet.clickforge.dev/download"
 
   livecheck do
-    url "https://deskpet-dev.clickforge.workers.dev/version.json"
+    url "https://deskpet.clickforge.dev/version.json"
     strategy :json do |json|
       json["version"]
     end
